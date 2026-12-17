@@ -72,7 +72,8 @@ jobs:
     name: Deploy
     if: >-
       github.event_name == 'push' &&
-      (github.ref_name == 'main' || github.repository != 'enactic/openarm')
+      github.ref_name == 'main' &&
+      (github.repository == 'enactic/openarm' || vars.DEPLOY_PAGES == 'true')
     needs: build
     permissions:
       pages: write

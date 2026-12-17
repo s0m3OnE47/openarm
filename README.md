@@ -1,5 +1,19 @@
 # OpenArm
 
+## Calibrated V1 workspace
+
+| Repository | Start here |
+| --- | --- |
+| [openarm_description](https://github.com/s0m3OnE47/openarm_description) | [Neck, stereo head and Jetson](https://github.com/s0m3OnE47/openarm_description/blob/main/docs/v1-head.md) · [V1 robot files](https://github.com/s0m3OnE47/openarm_description/tree/main/assets/robot/openarm_v1.0) |
+| [openarm_ros2](https://github.com/s0m3OnE47/openarm_ros2) | [Workspace versions](https://github.com/s0m3OnE47/openarm_ros2/blob/main/openarm.repos) · [Bring-up and mock launch](https://github.com/s0m3OnE47/openarm_ros2/tree/main/openarm_bringup) |
+| [openarm_can](https://github.com/s0m3OnE47/openarm_can) | Motor communication, classical CAN examples and diagnostic utilities |
+| [openarm_hardware](https://github.com/s0m3OnE47/openarm_hardware) | Mechanical design files and manufacturing references |
+
+On the local integration checkout, see `robot-integration/docs/ZERO_GUIDE.md` for the visual zero checks and kinematics lab.
+The links below follow upstream OpenArm. This fork builds the docs on pushes. Publishing from main requires GitHub Pages configured for Actions and the repository variable `DEPLOY_PAGES` set to `true`.
+
+## Upstream overview
+
 **OpenArm** is an open-source 7DOF humanoid arm designed for physical AI research and deployment in contact-rich environments. With high backdrivability and compliance, it is built with safe human-robot interaction in mind while delivering practical payload capabilities for real-world applications.
 
 <img alt="OpenArm in cell environment" src="website/assets/img/hardware/openarm_and_cell.png" />
